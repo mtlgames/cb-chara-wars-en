@@ -10,10 +10,19 @@ hashes, patching steps and known issues.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
-## What is translated
-All dialogue, menus and items, the title logo and subtitle, and the signs, speech balloons, sound effects and other
-in-game graphics labels. Names use the official or OVA spellings where they exist, in Western order, without
-honorifics; the credits are in English.
+## Translation status
+
+| Part | Status |
+|---|---|
+| Dialogue, shop conversations, system messages | Translated |
+| Menus, items and equipment, 2-player HUD | Translated |
+| Title logo and graphics with text | Translated (logo, subtitle, signs, speech balloons, sound effects, anatomy chart; carved tablets left as drawn: illegible scribbles) |
+| Later worlds, bosses, ending, anatomy quiz | Not checked in play |
+| Credits | Not checked in play (not located yet) |
+
+Names use the official or OVA spellings where they exist, in Western order, without honorifics.
+
+Known issues: anatomy chart organ labels are tight (16x16 pixel slots); see the release README.
 
 ## Building from source
 You need your own ROM under `rom/` (gitignored) and asar. See `CLAUDE.md` for the commands (`python -X utf8 build.py`,
