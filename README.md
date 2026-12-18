@@ -10,6 +10,15 @@ hashes, patching steps and known issues.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-shop.png" alt="Shop" width="49%">
+  <img src="docs/screenshots/03-town.png" alt="Town" width="49%">
+  <img src="docs/screenshots/04-gameplay.png" alt="Gameplay" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
